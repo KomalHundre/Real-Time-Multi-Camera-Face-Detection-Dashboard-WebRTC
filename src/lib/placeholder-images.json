@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "cam1",
+      "description": "Lobby camera view",
+      "imageUrl": "https://images.unsplash.com/photo-1723564606296-910ccb167d40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsb2JieSUyMHNlY3VyaXR5fGVufDB8fHx8MTc1ODc3NDI0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lobby security"
+    },
+    {
+      "id": "cam2",
+      "description": "Entrance camera view",
+      "imageUrl": "https://images.unsplash.com/photo-1667312070021-5af315e7bfb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidWlsZGluZyUyMGVudHJhbmNlfGVufDB8fHx8MTc1ODgxMDY1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building entrance"
+    },
+    {
+      "id": "cam3",
+      "description": "Parking lot view",
+      "imageUrl": "https://images.unsplash.com/photo-1505426519484-49cb8fef3def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYXJraW5nJTIwbG90fGVufDB8fHx8MTc1ODgxMDY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parking lot"
+    },
+    {
+      "id": "cam4",
+      "description": "Server room view",
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJ2ZXIlMjByb29tfGVufDB8fHx8MTc1ODc4MTQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server room"
+    },
+    {
+      "id": "cam5",
+      "description": "Rooftop view",
+      "imageUrl": "https://images.unsplash.com/photo-1654172054673-d1903bf55a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwcm9vZnRvcHxlbnwwfHx8fDE3NTg4MTA2NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city rooftop"
+    }
+  ]
+}
